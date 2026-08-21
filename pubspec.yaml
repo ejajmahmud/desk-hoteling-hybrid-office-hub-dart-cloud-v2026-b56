@@ -1,0 +1,15 @@
+name: desk_hoteling_hybrid_office_hub_dart_cloud_v2026_b56
+description: Desk Hoteling & Office Space Hybrid Reservation Hub powered by Dart 3.4 / Shelf & Docker Cloud-Native Rest Microservice
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  provider: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
